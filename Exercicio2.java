@@ -34,7 +34,7 @@ public class Exercicio2 {
             try {
                 double juros = Double.parseDouble(campoJuros.getText())/100;
                 double anos = Double.parseDouble(campoAnos.getText())*12; 
-                double deposito = Double.parseDouble(campoDeposito.getText()); 
+                double deposito = Double.parseDouble(campoDeposito.getText());         
                 double total = (deposito + juros) * anos;
                 campoTotal.setText(String.format("%.2f", total));
             } catch (Exception ex) { 
@@ -44,12 +44,6 @@ public class Exercicio2 {
 
         JPanel painelBotao = new JPanel(new FlowLayout(FlowLayout.RIGHT,0, 0));
         painelBotao.add(botao);
-
-
-
-
-
-
 
 
         panel.add(labelJuros);
